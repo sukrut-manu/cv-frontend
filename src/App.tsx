@@ -29,6 +29,16 @@ export default function App() {
     setShowSignInModal(true);
   };
 
+  const handleSwitchToSignUp = () => {
+    setShowSignInModal(false);
+    setShowSignUpModal(true);
+  };
+
+  const handleSwitchToSignIn = () => {
+    setShowSignUpModal(false);
+    setShowSignInModal(true);
+  };
+
   const renderCurrentSection = () => {
     switch (currentSection) {
       case 'features':
@@ -62,13 +72,15 @@ export default function App() {
       </main>
       <Footer />
       
-      <SignUpModal 
-        isOpen={showSignUpModal} 
-        onClose={() => setShowSignUpModal(false)} 
+      <SignUpModal
+        isOpen={showSignUpModal}
+        onClose={() => setShowSignUpModal(false)}
+        onSwitchToSignIn={handleSwitchToSignIn}
       />
-      <SignInModal 
-        isOpen={showSignInModal} 
-        onClose={() => setShowSignInModal(false)} 
+      <SignInModal
+        isOpen={showSignInModal}
+        onClose={() => setShowSignInModal(false)}
+        onSwitchToSignUp={handleSwitchToSignUp}
       />
     </div>
   );

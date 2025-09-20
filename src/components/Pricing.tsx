@@ -5,18 +5,18 @@ import { Check } from "lucide-react";
 const plans = [
   {
     name: "Free",
-    price: "$0",
+    price: "₹0",
     description: "Perfect for getting started",
     features: [
-      "3 AI tutoring sessions per week",
-      "Basic learning paths",
+      "5 AI Tutoring per month",
+      "Single use access",
       "Community access",
       "Mobile app access"
     ]
   },
   {
     name: "Pro",
-    price: "$19",
+    price: "₹699",
     description: "For serious learners",
     features: [
       "Unlimited AI tutoring sessions",
@@ -30,7 +30,7 @@ const plans = [
   },
   {
     name: "Team",
-    price: "$49",
+    price: "₹1499",
     description: "For teams and organizations",
     features: [
       "Everything in Pro",

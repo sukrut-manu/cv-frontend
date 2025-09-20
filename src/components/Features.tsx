@@ -1,35 +1,35 @@
-import { Brain, Code, Zap, Target, Users, BookOpen } from "lucide-react";
+import { Brain, HelpCircle, Zap, Target, Map, Mic } from "lucide-react";
 
 const features = [
   {
     icon: Brain,
-    title: "AI-Powered Tutoring",
-    description: "Get personalized guidance and explanations tailored to your learning style and pace."
+    title: "Multimodal Explanations",
+    description: "Learn any topic through text, voice, or AI-generated video."
   },
   {
-    icon: Code,
-    title: "Interactive Coding",
-    description: "Practice with real-world projects and receive instant feedback on your code."
+    icon: HelpCircle,
+    title: "Adaptive AI Quizzes",
+    description: "Test your knowledge with quizzes that adjust to your skill level."
   },
   {
     icon: Zap,
-    title: "Instant Help",
-    description: "Stuck on a problem? Get immediate assistance and explanations 24/7."
+    title: "Dynamic Flashcards",
+    description: "Instantly create flashcards for key concepts and definitions."
   },
   {
     icon: Target,
-    title: "Personalized Path",
-    description: "Follow a learning path designed specifically for your goals and skill level."
+    title: "AI Mentorship",
+    description: "Get personalized guidance and support for your learning journey."
   },
   {
-    icon: Users,
-    title: "Community Support",
-    description: "Join a vibrant community of learners and share your coding journey."
+    icon: Map,
+    title: "Build a Roadmap",
+    description: "Chart your path to expertise with a custom learning plan."
   },
   {
-    icon: BookOpen,
-    title: "Comprehensive Curriculum",
-    description: "Access courses covering everything from basics to advanced programming concepts."
+    icon: Mic,
+    title: "Voice Interview Practice",
+    description: "Master interviews with AI-driven, voice-based mock sessions."
   }
 ];
 

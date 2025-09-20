@@ -42,42 +42,25 @@ export function About() {
           </p>
         </div>
         
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
-          <div className="space-y-6">
-            <h3 className="text-3xl font-bold text-white font-poppins">Our Story</h3>
-            <p className="text-emerald-100/80 leading-relaxed">
-              Code Vault Tutor was born from a simple observation: traditional programming education 
-              doesn't work for everyone. Some people learn best through visual examples, others through 
-              hands-on practice, and many need a combination of approaches.
-            </p>
-            <p className="text-emerald-100/80 leading-relaxed">
-              That's why we created an AI tutor that adapts to your unique learning style, providing 
-              personalized explanations, interactive exercises, and real-time feedback that helps you 
-              learn faster and retain more.
-            </p>
-          </div>
-          
-          <div className="relative">
-            <div className="bg-gradient-to-br from-emerald-500/20 to-teal-500/20 rounded-2xl p-8 border border-emerald-400/30">
-              <h4 className="text-2xl font-bold text-white mb-4 font-poppins">By the Numbers</h4>
-              <div className="grid grid-cols-2 gap-4">
-                <div className="text-center">
-                  <div className="text-3xl font-bold text-emerald-400">10K+</div>
-                  <div className="text-emerald-200/70">Students</div>
-                </div>
-                <div className="text-center">
-                  <div className="text-3xl font-bold text-emerald-400">95%</div>
-                  <div className="text-emerald-200/70">Success Rate</div>
-                </div>
-                <div className="text-center">
-                  <div className="text-3xl font-bold text-emerald-400">50+</div>
-                  <div className="text-emerald-200/70">Languages</div>
-                </div>
-                <div className="text-center">
-                  <div className="text-3xl font-bold text-emerald-400">24/7</div>
-                  <div className="text-emerald-200/70">AI Support</div>
-                </div>
-              </div>
+        <div className="max-w-4xl mx-auto mb-16">
+          <div className="bg-gradient-to-br from-emerald-500/10 to-teal-500/10 rounded-3xl p-12 border border-emerald-400/20">
+            <h3 className="text-4xl font-bold text-white mb-8 font-poppins text-center">Our Story</h3>
+            <div className="space-y-6 text-center">
+              <p className="text-xl text-emerald-100/90 leading-relaxed">
+                Code Vault Tutor was born from a simple observation: traditional programming education 
+                doesn't work for everyone. Some people learn best through visual examples, others through 
+                hands-on practice, and many need a combination of approaches.
+              </p>
+              <p className="text-xl text-emerald-100/90 leading-relaxed">
+                That's why we created an AI tutor that adapts to your unique learning style, providing 
+                personalized explanations, interactive exercises, and real-time feedback that helps you 
+                learn faster and retain more.
+              </p>
+              <p className="text-lg text-emerald-200/80 leading-relaxed">
+                Today, we're proud to be at the forefront of AI-powered education, helping thousands of 
+                learners worldwide achieve their programming goals through innovative technology and 
+                personalized learning experiences.
+              </p>
             </div>
           </div>
         </div>
